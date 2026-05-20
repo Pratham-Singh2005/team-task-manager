@@ -3,7 +3,7 @@
 ====================================================
 
 LIVE APPLICATION URL: [Add after Railway deployment]
-GITHUB REPOSITORY:    [Add after pushing to GitHub]
+GITHUB REPOSITORY:    https://github.com/Pratham-Singh2005/team-task-manager
 
 ----------------------------------------------------
 PROJECT OVERVIEW
@@ -157,7 +157,7 @@ LOCAL SETUP INSTRUCTIONS
 Prerequisites: Node.js 18+, PostgreSQL (or uses SQLite locally)
 
 1. Clone the repository:
-   git clone <YOUR_GITHUB_URL>
+   git clone https://github.com/Pratham-Singh2005/team-task-manager.git
    cd taskflow
 
 2. Setup Backend:
